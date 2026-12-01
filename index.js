@@ -11,9 +11,8 @@ const path = require('path');
 const app = express();
 //포트 생성
 const PORT = Number(process.env.PORT) || 3000;
-app.get('/', (req,res) => {
-    res.status(200);
-    res.send('myWeb');
+app.get('/', (req, res) => {
+    res.redirect('/users/reg');
 });
 
 //뷰 엔진 설정
