@@ -40,4 +40,12 @@ router.route('/reg')
     }
 });
 
+
+router.route('/login')
+.get((req,res)=>{
+    res.render('login');
+})
+.post(async(req,res) =>{
+
+});
 module.exports = router;
